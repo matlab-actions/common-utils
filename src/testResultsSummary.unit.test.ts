@@ -185,7 +185,7 @@ describe("Artifact Processing Tests", () => {
             expect(core.summary.addHeading).toHaveBeenNthCalledWith(
                 1,
                 expect.stringContaining(
-                    '<a href="https://github.com/matlab-actions/run-tests/blob/main/README.md#view-test-results"',
+                    '<a href="https://github.com/matlab-actions/run-tests/blob/main/README.md#view-test-and-coverage-results"',
                 ),
             );
             expect(core.summary.addHeading).toHaveBeenNthCalledWith(

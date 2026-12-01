@@ -182,7 +182,7 @@ export function addSummary(
         // Add test results table if available
         if (testResultsData) {
             const helpLink =
-                `<a href="https://github.com/matlab-actions/run-tests/blob/main/README.md#view-test-results"` +
+                `<a href="https://github.com/matlab-actions/run-tests/blob/main/README.md#view-test-and-coverage-results"` +
                 ` target="_blank" title="View documentation">ℹ️</a>`;
 
             // Add overall header
