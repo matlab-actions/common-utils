@@ -46,5 +46,8 @@
     "bugs": {
         "url": "https://github.com/matlab-actions/common-utils/issues"
     },
-    "homepage": "https://github.com/matlab-actions/common-utils#readme"
+    "homepage": "https://github.com/matlab-actions/common-utils#readme",
+    "overrides": {
+        "minimatch@>=7.0.0": "^11.0.8"
+    }
 }
